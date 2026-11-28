@@ -1,5 +1,10 @@
 {
   "course": "MMR-v2",
+  "steps": {
+    "start": "startup",
+    "handoff": "handoff",
+    "measure": "measure2"
+  },
   "group": [
     "handoff"
   ],
