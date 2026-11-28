@@ -1,0 +1,42 @@
+{
+  "rooms": [
+    {
+      "id": "B7",
+      "at": "2026-12-07T09:30:00+08:00",
+      "capacity": 1,
+      "ability": "measure2",
+      "course": "MMR-v2"
+    },
+    {
+      "id": "B8",
+      "at": "2026-12-07T09:30:00+08:00",
+      "capacity": 2,
+      "ability": "measure2",
+      "course": "MMR-v1"
+    }
+  ],
+  "signoffs": [
+    {
+      "id": "SA1",
+      "student": "ST1",
+      "ability": "safety",
+      "course": "MMR-v2",
+      "state": "valid"
+    },
+    {
+      "id": "SA2",
+      "student": "ST2",
+      "ability": "safety",
+      "course": "MMR-v2",
+      "state": "valid"
+    },
+    {
+      "id": "SA3",
+      "supersedes": "SA2",
+      "student": "ST2",
+      "ability": "safety",
+      "course": "MMR-v2",
+      "state": "withdrawn"
+    }
+  ]
+}

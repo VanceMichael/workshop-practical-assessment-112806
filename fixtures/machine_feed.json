@@ -1,0 +1,39 @@
+[
+  {
+    "station": "S1",
+    "clockRev": "A",
+    "workpiece": "WP3",
+    "step": "start",
+    "operatorBadge": "BA",
+    "tick": 141,
+    "group": "KG4"
+  },
+  {
+    "station": "S1",
+    "clockRev": "A",
+    "workpiece": "WP3",
+    "step": "handoff",
+    "operatorBadge": "BA",
+    "tick": 162,
+    "group": "KG4"
+  },
+  {
+    "station": "S1",
+    "clockRev": "A",
+    "workpiece": "WP3",
+    "step": "measure",
+    "operatorBadge": "BB",
+    "tick": 193,
+    "group": "KG4"
+  },
+  {
+    "station": "S1",
+    "clockRev": "B",
+    "workpiece": "WP3",
+    "step": "measure",
+    "operatorBadge": "BA",
+    "tick": 193,
+    "group": "KG4",
+    "correctionOf": "A"
+  }
+]

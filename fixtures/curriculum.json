@@ -1,0 +1,42 @@
+{
+  "course": "MMR-v2",
+  "group": [
+    "handoff"
+  ],
+  "personal": [
+    "safety",
+    "startup",
+    "measure2"
+  ],
+  "prerequisite": {
+    "startup": [
+      "safety"
+    ],
+    "measure2": [
+      "safety"
+    ]
+  },
+  "creditMap": [
+    {
+      "origin": "MMR-v1",
+      "credit": "startup",
+      "canCover": "startup"
+    },
+    {
+      "origin": "MMR-v1",
+      "credit": "meas",
+      "canCover": null
+    }
+  ],
+  "badges": {
+    "BA": "ST1",
+    "BB": "ST2"
+  },
+  "groupMembers": {
+    "KG4": [
+      "ST1",
+      "ST2"
+    ]
+  },
+  "rule": "个人动作须匹配机台记录与老师确认。现场安全确认按学员关联日期和课程版本，撤回只停仍依赖该凭证的确认。"
+}

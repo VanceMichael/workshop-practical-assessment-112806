@@ -1,0 +1,46 @@
+{
+  "routes": [
+    {
+      "method": "POST",
+      "path": "/registrar/credits",
+      "request": {
+        "ref": "CR21",
+        "student": "ST2",
+        "course": "MMR-v2",
+        "ability": "measure2",
+        "state": "recognized"
+      },
+      "responses": [
+        [
+          202,
+          {
+            "receipt": "CR21",
+            "stored": false
+          }
+        ]
+      ],
+      "notes": "学籍可能只确认部分能力。写入应关联 ref，撤回对应同一能力曾送旧凭据。"
+    },
+    {
+      "method": "GET",
+      "path": "/registrar/credits/CR21",
+      "request": null,
+      "responses": [
+        [
+          200,
+          {
+            "stored": false
+          }
+        ],
+        [
+          200,
+          {
+            "stored": true,
+            "booking": "REC6"
+          }
+        ]
+      ],
+      "notes": "查询返回存入学籍的状态，流程中仍可能收到更正。"
+    }
+  ]
+}
